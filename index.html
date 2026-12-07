@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Ananya Sharma">
+  <meta name="description" content="Save and restore a mythical creature using localStorage and JSON.">
+  <title>BrowserMemory | Mythical Creature</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Mythical Creature Memory</h1>
+
+    <label for="creature-name">Favorite mythical creature</label>
+    <input type="text" id="creature-name" placeholder="Phoenix">
+
+    <label for="power-level">Power level (1–100)</label>
+    <input type="number" id="power-level" min="1" max="100" step="1" required>
+
+    <div class="buttons">
+      <button type="button" id="save-button">Save</button>
+      <button type="button" id="load-button">Load</button>
+      <button type="button" id="clear-button">Clear</button>
+    </div>
+
+    <p id="message" role="status"></p>
+  </main>
+</body>
+</html>
